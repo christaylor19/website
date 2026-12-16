@@ -38,7 +38,7 @@ p{margin:0}
 <div class="role"><b>ClearScore · London</b><span class="when">Apr 2023 – now</span></div>
 <div class="titles">Senior Frontend Engineer (Jan 2025 – now) · Frontend Engineer (Apr 2023 – Jan 2025)</div>
 <ul>
-<li><b>Credit marketplace rebuild (2024–now):</b> ClearScore's new marketplace for comparing and applying for credit cards and loans, live in the UK, Canada, Australia, New Zealand and South Africa. Node (Fastify) services that send each screen to the web and apps as server-driven UI, built on Kafka events and Postgres. Led the first release, the listing page and how rollouts are controlled. For UK credit cards, a statistically significant increase in people going from logging in to clicking apply.</li>
+<li><b>Credit marketplace rebuild (2025–now):</b> ClearScore's new marketplace for comparing and applying for credit cards and loans, live in the UK, Canada, Australia, New Zealand and South Africa. Node (Fastify) services that send each screen to the web and apps as server-driven UI, built on Kafka events and Postgres. Led the first release, the listing page and how rollouts are controlled. For UK credit cards, a statistically significant increase in people going from logging in to clicking apply.</li>
 <li><b>CS24:</b> seconded to Credit Health for the global redesign of the credit report, built on server-driven UI and an event-driven architecture on Kafka. Owned the Accounts section in every market through to launch in Nov 2024.</li>
 <li><b>Growth:</b> ran A/B experiments across the web app and home feed, and worked on the shared React frontend platform.</li>
 <li>Build the Claude Code skills the team uses for investigating issues, testing and on-call. Review about as much code as I write.</li>
