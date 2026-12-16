@@ -29,16 +29,16 @@ p{margin:0}
 .break{color:#6b655d}
 </style></head><body>
 <h1>Chris Taylor</h1>
-<div class="contact">Senior Frontend Engineer · London · <a href="https://www.ctaylor.dev">ctaylor.dev</a> · <a href="https://www.linkedin.com/in/chris-taylor-b50703a7/">linkedin.com/in/chris-taylor-b50703a7</a> · <a href="https://github.com/christaylor19">github.com/christaylor19</a> · <a href="mailto:christaylor94.dev@gmail.com">christaylor94.dev@gmail.com</a></div>
+<div class="contact">Product Engineer · London · <a href="https://www.ctaylor.dev">ctaylor.dev</a> · <a href="https://www.linkedin.com/in/chris-taylor-b50703a7/">linkedin.com/in/chris-taylor-b50703a7</a> · <a href="https://github.com/christaylor19">github.com/christaylor19</a> · <a href="mailto:christaylor94.dev@gmail.com">christaylor94.dev@gmail.com</a></div>
 
 <h2>Summary</h2>
-<p>Frontend engineer with over eight years building web products, from React apps to the server-driven services behind them. I'm an agentic engineer: I build with Claude Code agents, shared skills, design systems that agents follow, and checks that prove the result. I studied geography and GIS before I wrote code, and still make maps for fun.</p>
+<p>Product engineer with over eight years building web products, from React apps to the Node services behind them. I build with Claude Code agents, shared skills and checks that prove the result. I studied geography and GIS before I wrote code, and still make maps for fun.</p>
 
 <h2>Experience</h2>
 <div class="role"><b>ClearScore · London</b><span class="when">Apr 2023 – now</span></div>
 <div class="titles">Senior Frontend Engineer (Jan 2025 – now) · Frontend Engineer (Apr 2023 – Jan 2025)</div>
 <ul>
-<li><b>Marketplace Transformation:</b> work on the backend-for-frontend, the Node services that build server-driven UI for web and apps in the rebuilt credit marketplace. Top contributor to its codebase; spent two weeks in Sydney for the Australian rollout.</li>
+<li><b>Credit marketplace rebuild (2024–now):</b> ClearScore's new marketplace for comparing and applying for credit cards and loans, live in the UK, Canada, Australia, New Zealand and South Africa. Node (Fastify) services that send each screen to the web and apps as server-driven UI, built on Kafka events and Postgres. Led the first release, the listing page and how rollouts are controlled. For UK credit cards, a statistically significant increase in people going from logging in to clicking apply.</li>
 <li><b>CS24:</b> seconded to Credit Health for the global redesign of the credit report, built on server-driven UI and an event-driven architecture on Kafka. Owned the Accounts section in every market through to launch in Nov 2024.</li>
 <li><b>Growth:</b> ran A/B experiments across the web app and home feed, and worked on the shared React frontend platform.</li>
 <li>Build the Claude Code skills the team uses for investigating issues, testing and on-call. Review about as much code as I write.</li>
@@ -49,9 +49,9 @@ p{margin:0}
 <div class="role"><b>Perlego · London</b><span class="when">Mar 2020 – Sep 2022</span></div>
 <div class="titles">Senior Software Engineer (Jun 2021 – Sep 2022) · Software Engineer (Mar 2020 – Jun 2021)</div>
 <ul>
-<li>Led the Library squad: student-facing pages, search and microservices.</li>
-<li>Moved the web app to TypeScript, raised test coverage, and migrated to automated CI/CD.</li>
-<li>Created Perlego UI, a private component library for the web apps.</li>
+<li>Led the Library squad from February 2021: the student-facing library, search and the services behind them.</li>
+<li>Worked across the stack: the React web app and the TypeScript microservices behind it, running on AWS (Lambda, DynamoDB, S3, SQS).</li>
+<li>Moved the web app to TypeScript, raised test coverage and moved to automated CI/CD. Created Perlego UI, the component library.</li>
 </ul>
 
 <div class="role"><b>APAK Group · Newbury</b><span class="when">Sep 2017 – Mar 2020</span></div>
@@ -66,7 +66,7 @@ p{margin:0}
 </ul>
 
 <h2>Skills</h2>
-<p>Agentic engineering: Claude Code, subagents, skills, hooks, MCP · TypeScript · React · Node (Fastify) · Kafka · Postgres · Playwright · Datadog</p>
+<p>Agentic engineering: Claude Code, subagents, skills, hooks, MCP · TypeScript · React · Node (Fastify) · Kafka · Postgres · AWS · Playwright · Datadog</p>
 
 <h2>Education</h2>
 <p>MSc Geographic Information Science, University of Edinburgh, 2017 · BSc Human &amp; Physical Geography (2:1), University of Reading, 2016, including an Erasmus semester in Bergen</p>
